@@ -3,11 +3,11 @@ import logging
 import random
 import time
 
-# Создание логгера
+# создаем логгер
 main_logger = logging.getLogger(__name__)
 main_logger.setLevel(logging.INFO)
 
-# Настройка
+# настройка
 main_handler = logging.FileHandler("main.log", mode='w')
 main_formatter = logging.Formatter("%(name)s %(asctime)s %(levelname)s %(message)s")
 main_handler.setFormatter(main_formatter)
@@ -73,7 +73,7 @@ def run_single_sort(original_list, choice):
             main_logger.info(f"Запуск {name}")
             arr_copy = original_list.copy()
 
-            # Замер времени выполнения
+            # замеряем время выполнения
             start_time = time.time()
 
             if sort_func == merge_sort:
